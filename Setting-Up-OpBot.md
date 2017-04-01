@@ -1,7 +1,5 @@
 # Setting Up OpBot
 
-[Page under construction]
-
 #### Install OpBot
 
 Compile the source or use the setup program from [here](https://1drv.ms/u/s!Am-y4kYkknw6ejHQeLvdxFdD8OE).
