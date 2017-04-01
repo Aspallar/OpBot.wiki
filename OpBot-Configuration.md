@@ -1,5 +1,3 @@
-# OpBot Configuration
-
 To configure OpBot edit the Opbot.exe.config file that is in OpBot's installation folder and modify the \<applicationSettings> section replacing the values with ones appropriate for your bot and discord server.
 
 It looks like this...
