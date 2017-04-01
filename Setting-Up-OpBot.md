@@ -4,27 +4,39 @@
 
 #### Install OpBot
 
-to be completed
+Compile the source or use the setup program from [here](https://1drv.ms/u/s!Am-y4kYkknw6ejHQeLvdxFdD8OE).
 
 #### Create a discord bot
 
-to be completed
+Go to discord your apps page https://discordapp.com/developers/applications/me
+
+1. Click on 'New App'
+2. Fill in the 'APP NAME' field with the name you wish to give to your bot. 'OpBot' is recommended but you can call it whatever you like.
+3. Optionally specify an icon for the Bot by clicking on the circle below 'APP ICON'.
+4. There is no need to specify a Redirect.
+5. Click the 'Create App' button.
+6. Click the 'Create a Bot User' button
+7. You will get a warning message. Click the 'Yes, do it' button.
+8. Click the 'click to reveal' link next to 'Token'.
+
+Take a note of the 'Client ID' and the 'Token' (by copy and paste into notepad or equivalent)
+you will need both of these later.
 
 #### Grant the bot access to your server
 
 Copy the following URL...
 
 ```
-https://discordapp.com/api/oauth2/authorize?client_id=<bot user id here>&scope=bot&permissions=0
+https://discordapp.com/api/oauth2/authorize?client_id=<bot client id&scope=bot&permissions=0
 ```
 
-Replace \<bot user id> with the user id obtained in *Create a discord bot*.
+Replace \<bot client id> with the client ID obtained in *Create a discord bot*.
 
 While logged into discord start a browser and paste the resulting URL into the browser.
 This will take you to a page that will allow you to grant the bot access to your server.
 
 
-Then assign a role to the bot user that contains the 'Manage Messages' permission.
+In Discord assign a role to the bot user that contains the 'Manage Messages' permission.
 The OpBot needs this in order to pin the operations message.
 
 #### Enable developer mode in discord
