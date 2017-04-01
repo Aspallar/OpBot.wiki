@@ -4,11 +4,11 @@
 
 #### Install OpBot
 
-[tba]
+to be completed
 
 #### Create a discord bot
 
-[tba]
+to be completed
 
 #### Grant the bot access to your server
 
