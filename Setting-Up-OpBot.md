@@ -12,10 +12,20 @@
 
 #### Grant the bot access to your server
 
-[tba]
+Copy the following URL...
 
-Assign a role to the bot user that contains the 'Manage Messages' permission. The OpBot 
-needs this in order to pin the operations message.
+```
+https://discordapp.com/api/oauth2/authorize?client_id=<bot user id here>&scope=bot&permissions=0
+```
+
+Replace \<bot user id> with the user id obtained in *Create a discord bot*.
+
+While logged into discord start a browser and paste the resulting URL into the browser.
+This will take you to a page that will allow you to grant the bot access to your server.
+
+
+Then assign a role to the bot user that contains the 'Manage Messages' permission.
+The OpBot needs this in order to pin the operations message.
 
 #### Enable developer mode in discord
 
