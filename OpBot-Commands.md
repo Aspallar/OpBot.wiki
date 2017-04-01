@@ -1,6 +1,6 @@
 # OpBot Commands
 
-All commands must start with a mention to OpBot (e.g. @OpBot).
+All commands must start with a mention to OpBot (e.g. @OpBot or whatever your OpBot is called on your server).
 
 Parameters enclosed in square brackets [] are optional.
 
