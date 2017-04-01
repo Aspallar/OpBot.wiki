@@ -2,6 +2,8 @@ All commands must start with a mention to OpBot (e.g. @OpBot or whatever your Op
 
 Parameters enclosed in square brackets [] are optional.
 
+See the [Home Page](https://github.com/Aspallar/OpBot/wiki) for a screenshot of the commands in action.
+
 ## Create a new operation event
 @OpBot create \<op> \<size> \<day> [\<time>] [\<mode>]
 
@@ -111,4 +113,11 @@ This will repost the current operation, deleting the old operation message.
 @OpBot purge
 
 This will delete the last 50 or so messages in the events channel, with the exception of the current operation message. Can only be used by OpBot admin users. To avoid discord rate limits messages are deleted at a rate of one per 1.5 seconds. Use with caution.
+
+## Version
+
+@OpBot ver
+
+This will display the version of OpBot that is running. Alternatively if you like
+typing you can use '@OpBot version'.
 
