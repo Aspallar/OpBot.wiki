@@ -1,6 +1,6 @@
 #### Install OpBot
 
-Compile the source or use the setup program from [here](https://1drv.ms/u/s!Am-y4kYkknw6ejHQeLvdxFdD8OE).
+Compile the source or use the setup program from [here](https://1drv.ms/u/s!Am-y4kYkknw6e7y6DOs1qX1UOzw).
 
 #### Create a discord bot
 
