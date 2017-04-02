@@ -69,6 +69,30 @@ See the [Home Page](https://github.com/Aspallar/OpBot/wiki) for a screenshot of 
 
 To change your role just signup again with the new role.
 
+## Specify alternate roles (for yourself)
+
+@OpBot alt [\<role>][\<role>][\<role>]
+
+Specifying alt on its own with no roles will remove your alternate roles.
+
+#### Examples
+
+@OpBot alt dps  
+@OpBot alt *  
+@OpBot alt dps tank
+
+## Specify alternate roles (for someone else)
+
+@OpBot @\<user> [\<role>][\<role>][\<role>]
+
+#### Example
+
+@OpBot @Aspallar tank
+
+## Signup as a reserve
+
+Use the ALT command above, just don't signup as well.
+
 ## Add a note
 @OpBot addnote \<The text of the note>
 
@@ -81,7 +105,9 @@ or specify * to delete all notes.
 ## Display Group Finder Operations
 @OpBot gf [\<days>]
 
-where \<days> is the number of days to display, defaults to 7
+where \<days> is the number of days to display, defaults to 7.
+
+To avoid clutter the GF reply will be deleted after one minute.
 
 ## Edit current operation details
 
