@@ -5,9 +5,12 @@ Parameters enclosed in square brackets [] are optional.
 See the [Home Page](https://github.com/Aspallar/OpBot/wiki) for a screenshot of the commands in action.
 
 ## Create a new operation event
-@OpBot create \<op> \<size> \<day> [\<time>] [\<mode>]
+@OpBot create [\<op>] [\<size>] [\<day>] [\<time>] [\<mode>]
 
-\<op> is one of  
+The create command can be abbreviated to c.  
+The parameters can appear in any order and any of them can be omitted.
+
+\<op> is one of 
 * EV  Eternity Vault  
 * KP  Karagga's Palace  
 * EC  Explosive Conflict  
@@ -17,23 +20,33 @@ See the [Home Page](https://github.com/Aspallar/OpBot/wiki) for a screenshot of 
 * DP  The Dread Palace  
 * RAV The Ravagers  
 * TOS Temple of Sacrifice  
-* GF  Group Finder (will create whatever op is in group finder on the specified day.)
-
+* GF  Group Finder (will create whatever op is in group finder on the specified day.) 
 
 \<size> is 8 or 16
 
 \<day> is the day of the operation (mon, tue, wed etc)
 
-\<time> is the time of operation in UTC, defaults to 19:30 if omitted.
+\<time> is the time of operation in UTC.
 
-\<mode> is one of (defaults to SM if omitted)  
+\<mode> is one of 
 * SM  
 * VM  
 * MM  
 
+If a parameter is omitted the defaults are  
+
+| Param | Default |
+--- | ---
+\<op> | GF
+\<size> | 8
+\<day> | today
+\<time> | 19:30 UTC (18:30 UTC during summer time)
+\<mode> | SM
 
 #### Examples:
-@OpBot create KP 8 Fri  
+@ObBot c tue  
+@OpBot c tue 16 kp  
+@OpBot cre KP 8 Fri  
 @OpBot create rav 16 Thu 16:00 VM
 
 ## Signup yourself
