@@ -10,17 +10,27 @@ See the [Home Page](https://github.com/Aspallar/OpBot/wiki) for a screenshot of 
 The create command can be abbreviated to c.  
 The parameters can appear in any order and any of them can be omitted.
 
-\<op> is one of 
-* EV  Eternity Vault  
-* KP  Karagga's Palace  
-* EC  Explosive Conflict  
-* TFB Terror From Beyond  
-* SV  Scum and Villainy  
-* DF  The Dread Fortress  
-* DP  The Dread Palace  
-* RAV The Ravagers  
-* TOS Temple of Sacrifice  
-* GF  Group Finder (will create whatever op is in group finder on the specified day.) 
+\<op> is one of  
+
+\<op> | Operation
+--- | ---
+EV | Eternity Vault  
+KP | Karagga's Palace  
+EC | Explosive Conflict  
+TFB | Terror From Beyond  
+SV | Scum and Villainy  
+DF | The Dread Fortress  
+DP | The Dread Palace  
+RAV | The Ravagers  
+TOS | Temple of Sacrifice  
+GF | Group Finder *(will create whatever op is in group finder on the specified day.)*
+TC | Toborro's Courtyard
+EYE | The Eyeless
+TY | Tyth (new 5.2 operation)
+XEN | Xenoanalyst II
+CM | Colossal Monolith
+WB | World Boss *(Use notes to specify which ones)*
+OTH | Other *(Use notes to specify details)*
 
 \<size> is 8 or 16
 
@@ -146,6 +156,10 @@ in order to avoid clutering the raid channel.
 @OpBot repost
 
 This will repost the current operation, deleting the old operation message.
+
+## Cancel the current operation
+
+@OpBot no operation
 
 ## Purge messges
 
