@@ -167,7 +167,7 @@ This will repost the current operation, deleting the old operation message.
 
 ## Close an operation
 
-@OpBot close [operation number]
+@OpBot close \<operation number>
 
 Note that operations are automatically closed shortly after their start time has been reached.
 
