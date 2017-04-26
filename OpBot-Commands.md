@@ -59,34 +59,41 @@ If a parameter is omitted the defaults are
 @OpBot cre KP 8 Fri  
 @OpBot create rav 16 Thu 16:00 VM
 
+## Specifying which operation
+
+All the following commands that affect an operation take an optional -OPn where n is the operation number. If you omit it the command will apply to the lowest numbered operation.
+The operation number is the big blue number at the top left of the operation message.
+
 ## Signup yourself
-@OpBot \<primary role>
+@OpBot \<primary role> [-OPn]
 
 \<primary role> is one of  
 * tank  
 * dps  
 * heal (or heals, healz)
 
-
 #### Examples
 @OpBot dps  
-@OpBot tank 
+@OpBot tank -op3
 
 ## Sign someone else up
-@OpBot @\<user to signup> \<primary role>
+@OpBot @\<user to signup> \<primary role> [-OPn]
 
 #### Example
-@OpBot @Aspallar heal
+@OpBot @Aspallar heal  
+@OpBot @Aspallar heal -op2
 
 ## Remove a signup (for yourself)
-@OpBot remove
+@OpBot remove  
+@OpBot remove -op3
 
 ## Remove a signup (for someone else)
-@OpBot remove @\<user to remove>
+@OpBot remove @\<user to remove> [-OPn]
 
 #### Example
 
 @OpBot @Aspallar remove
+@OpBot @Aspallar -op3 remove
 
 ## Changing a role
 
@@ -94,19 +101,20 @@ To change your role just signup again with the new role.
 
 ## Specify alternate roles (for yourself)
 
-@OpBot alt [\<role>][\<role>][\<role>]
+@OpBot alt [\<role>][\<role>][\<role>][-OPn]
 
 Specifying alt on its own with no roles will remove your alternate roles.
+Specify 'all' or * as a role for all roles.
 
 #### Examples
 
 @OpBot alt dps  
-@OpBot alt *  
+@OpBot alt * -op2 
 @OpBot alt dps tank
 
 ## Specify alternate roles (for someone else)
 
-@OpBot @\<user> [\<role>][\<role>][\<role>]
+@OpBot @\<user> [\<role>][\<role>][\<role>][-OPn]
 
 #### Example
 
@@ -117,10 +125,10 @@ Specifying alt on its own with no roles will remove your alternate roles.
 Use the ALT command above, just don't signup as well.
 
 ## Add a note
-@OpBot addnote \<The text of the note>
+@OpBot addnote \<The text of the note> [-OPn]
 
 ## Delete a note
-@OpBot delnote \<notenumber>
+@OpBot delnote \<notenumber> [-OPn]
 
 where \<notenumber> is the number of the note, 1 for the first note 2 for the second etc,
 or specify * to delete all notes.
@@ -134,20 +142,20 @@ To avoid clutter the GF reply will be deleted after one minute.
 
 ## Edit current operation details
 
-@OpBot edit \<op>\|\<day>\|\<size>\|\<time>|\<mode>
+@OpBot edit [\<op>] [\<size>] [\<day>] [\<time>] [\<mode>] [-OPn]
 
 #### Examples
 
-@OpBot edit 20:00  
-@OpBot edit sv  
-@OpBot edit sm  
+@OpBot edit 20:00 sv -op2
+@OpBot edit sv -op2 
+@OpBot edit sm 
 @Opbot edit tue
 
 ## Raid Times
 
-@Opbot raidtimes
+@Opbot raidtimes [-OPn]
 
-This will show the time of the current operation in a large number of timezones.
+This will show the time of the selected operation in a large number of timezones.
 As the resulting message is quite large it will automatically be deleted after three minutes
 in order to avoid clutering the raid channel.
 
@@ -157,9 +165,15 @@ in order to avoid clutering the raid channel.
 
 This will repost the current operation, deleting the old operation message.
 
-## Cancel the current operation
+## Close an operation
 
-@OpBot no operation
+@OpBot close [operation number]
+
+Note that operations are automatically closed shortly after their start time has been reached.
+
+#### Example
+
+@OpBot close 2
 
 ## Purge messges
 
