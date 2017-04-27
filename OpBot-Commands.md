@@ -115,7 +115,7 @@ Specify 'all' or * as a role for all roles.
 
 ## Specify alternate roles (for someone else)
 
-@OpBot @\<user> [\<role>][\<role>][\<role>][-OPn]
+@OpBot @\<user> alt [\<role>][\<role>][\<role>][-OPn]
 
 #### Example
 
