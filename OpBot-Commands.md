@@ -61,8 +61,9 @@ If a parameter is omitted the defaults are
 
 ## Specifying which operation
 
-All the following commands that affect an operation take an optional -OPn where n is the operation number. If you omit it the command will apply to the lowest numbered operation.
-The operation number is the big blue number at the top left of the operation message.
+All the following commands that affect an operation take an optional -OPn where n is the operation number you wish the command to operate upon. The operation number is the big blue number at the top left of the operation message.
+
+You can also set a default operation for yourself using the setop command (see below), if no -OPn switch is specified in the command the the command will operate on your default operation, or the lowest numbered opration if you have not used the setop command.
 
 ## Signup yourself
 @OpBot \<primary role> [-OPn]
@@ -151,6 +152,19 @@ To avoid clutter the GF reply will be deleted after one minute.
 @OpBot edit sm 
 @Opbot edit tue
 
+## Set your default operation
+
+@OpBot setop \<operation number>  
+or  
+@OpBot op \<operation number>  
+
+This will make all subsequent commands executed by you work on the operation specified
+when the command does not contain a -OPn switch.
+
+#### Example
+
+@OpBot op 2
+
 ## Raid Times
 
 @Opbot raidtimes [-OPn]
@@ -164,6 +178,7 @@ in order to avoid clutering the raid channel.
 @OpBot repost
 
 This will repost the current operation, deleting the old operation message.
+This command has been removed in the current version.
 
 ## Close an operation
 
