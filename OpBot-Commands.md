@@ -26,7 +26,7 @@ TOS | Temple of Sacrifice
 GF | Group Finder *(will create whatever op is in group finder on the specified day.)*
 TC | Toborro's Courtyard
 EYE | The Eyeless
-TY | Tyth (new 5.2 operation)
+MG | Valley of the Machine Gods (Tyth)
 XEN | Xenoanalyst II
 CM | Colossal Monolith
 WB | World Boss *(Use notes to specify which ones)*
@@ -63,7 +63,9 @@ If a parameter is omitted the defaults are
 
 All the following commands that affect an operation take an optional -OPn where n is the operation number you wish the command to operate upon. The operation number is the big blue number at the top left of the operation message.
 
-You can also set a default operation for yourself using the setop command (see below), if no -OPn switch is specified in the command the the command will operate on your default operation, or the lowest numbered opration if you have not used the setop command.
+You can omit the OP part of -OPn, e.g just -n where n is the operation number.
+
+You can also set a default operation for yourself using the setop command (see below), if no -OPn switch is specified in the command the the command will operate on your default operation, or the lowest numbered operation if you have not used the setop command.
 
 ## Signup yourself
 @OpBot \<primary role> [-OPn]
@@ -83,6 +85,7 @@ You can also set a default operation for yourself using the setop command (see b
 #### Example
 @OpBot @Aspallar heal  
 @OpBot @Aspallar heal -op2
+@OpBot @Aspallar heal -2
 
 ## Remove a signup (for yourself)
 @OpBot remove  
