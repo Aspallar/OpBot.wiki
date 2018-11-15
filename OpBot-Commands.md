@@ -96,7 +96,7 @@ You can also set a default operation for yourself using the setop command (see b
 
 #### Example
 
-@OpBot @Aspallar remove
+@OpBot @Aspallar remove 
 @OpBot @Aspallar -op3 remove
 
 ## Changing a role
