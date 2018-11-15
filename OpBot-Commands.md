@@ -1,4 +1,4 @@
-All commands must start with a mention to OpBot (e.g. @OpBot or whatever your OpBot is called on your server).
+All commands must start either with a mention to OpBot (e.g. @OpBot or whatever your OpBot is called on your server), or an exclamation mark (!).
 
 Parameters enclosed in square brackets [] are optional.
 
@@ -26,7 +26,7 @@ TOS | Temple of Sacrifice
 GF | Group Finder *(will create whatever op is in group finder on the specified day.)*
 TC | Toborro's Courtyard
 EYE | The Eyeless
-MG | Valley of the Machine Gods (Tyth)
+MG | Valley of the Machine Gods
 XEN | Xenoanalyst II
 CM | Colossal Monolith
 WB | World Boss *(Use notes to specify which ones)*
@@ -55,8 +55,8 @@ If a parameter is omitted the defaults are
 
 #### Examples:
 @ObBot c tue  
-@OpBot c tue 16 kp  
-@OpBot cre KP 8 Fri  
+!c tue 16 kp  
+!cre KP 8 Fri  
 @OpBot create rav 16 Thu 16:00 VM
 
 ## Specifying which operation
@@ -77,15 +77,15 @@ You can also set a default operation for yourself using the setop command (see b
 
 #### Examples
 @OpBot dps  
-@OpBot tank -op3
+!tank -op3
 
 ## Sign someone else up
 @OpBot @\<user to signup> \<primary role> [-OPn]
 
 #### Example
 @OpBot @Aspallar heal  
-@OpBot @Aspallar heal -op2
-@OpBot @Aspallar heal -2
+! @Aspallar heal -op2
+! @Aspallar heal -2
 
 ## Remove a signup (for yourself)
 @OpBot remove  
@@ -180,8 +180,7 @@ in order to avoid clutering the raid channel.
 
 @OpBot repost
 
-This will repost the current operation, deleting the old operation message.
-This command has been removed in the current version.
+This will repost the current operations, deleting the old operation messages.
 
 ## Close an operation
 
@@ -193,11 +192,24 @@ Note that operations are automatically closed shortly after their start time has
 
 @OpBot close 2
 
+## List all open operations
+
+@OpBot list
+
+## Personal alerts
+
+If you want you can request the OpBot to PM you whan a new event is created by using the command
+
+!alertme
+
+To turn alerts off just repeat the command, it toggles alerts on anf off. Please make sure that your discord settings allow personal messages from
+the OpBot account before using this command.
+
 ## Purge messges
 
 @OpBot purge
 
-This will delete the last 50 or so messages in the events channel, with the exception of the current operation message. Can only be used by OpBot admin users. To avoid discord rate limits messages are deleted at a rate of one per 1.5 seconds. Use with caution.
+This will delete the last 50 or so messages in the events channel, with the exception of the current operation messages. Can only be used by OpBot admin users. To avoid discord rate limits messages are deleted at a rate of one per 1.5 seconds. Use with caution.
 
 ## Version
 
