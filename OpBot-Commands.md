@@ -84,7 +84,7 @@ You can also set a default operation for yourself using the setop command (see b
 
 #### Example
 @OpBot @Aspallar heal  
-! @Aspallar heal -op2
+! @Aspallar heal -op2  
 ! @Aspallar heal -2
 
 ## Remove a signup (for yourself)
