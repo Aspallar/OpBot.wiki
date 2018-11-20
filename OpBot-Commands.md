@@ -89,19 +89,19 @@ You can also set a default operation for yourself using the setop command (see b
 
 ## Remove a signup (for yourself)
 @OpBot remove  
-@OpBot remove -op3
+@OpBot remove -op3 
 
 ## Remove a signup (for someone else)
 @OpBot remove @\<user to remove> [-OPn]
 
 #### Example
 
-@OpBot @Aspallar remove 
-@OpBot @Aspallar -op3 remove
+@OpBot @Aspallar remove  
+@OpBot @Aspallar -op3 remove  
 
 ## Changing a role
 
-To change your role just signup again with the new role.
+To change your role just sign up again with the new role.
 
 ## Specify alternate roles (for yourself)
 
@@ -113,8 +113,8 @@ Specify 'all' or * as a role for all roles.
 #### Examples
 
 @OpBot alt dps  
-@OpBot alt * -op2 
-@OpBot alt dps tank
+@OpBot alt * -op2  
+@OpBot alt dps tank  
 
 ## Specify alternate roles (for someone else)
 
@@ -150,10 +150,10 @@ To avoid clutter the GF reply will be deleted after one minute.
 
 #### Examples
 
-@OpBot edit 20:00 sv -op2
-@OpBot edit sv -op2 
-@OpBot edit sm 
-@Opbot edit tue
+!edit 20:00 sv -op2  
+!edit sv -op2  
+@OpBot edit sm  
+@Opbot edit tue  
 
 ## Set your default operation
 
@@ -205,6 +205,18 @@ If you want you can request the OpBot to PM you whan a new event is created by u
 To turn alerts off just repeat the command, it toggles alerts on anf off. Please make sure that your discord settings allow personal messages from
 the OpBot account before using this command.
 
+## Monitor Twitter
+
+OpBot can monitor twitter during server downtime looking for the "servers are available again" tweet. As soon as it is detected a message is posted alerting users that the servers are back online and OpBot stops monitoring twitter. The command is
+
+!monitor
+
+Note that you should only start the monitoring when the servers are down, if you use the monitor command while they are up OpBot will post the message immediately.
+
+You can stop monitoring twitter before the servers are back online by using the command
+
+!monitor stop
+
 ## Purge messges
 
 @OpBot purge
@@ -213,7 +225,7 @@ This will delete the last 50 or so messages in the events channel, with the exce
 
 ## Version
 
-@OpBot ver
+!ver
 
 This will display the version of OpBot that is running. Alternatively if you like
 typing you can use '@OpBot version'.
